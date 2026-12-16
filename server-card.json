@@ -1,0 +1,29 @@
+{
+    "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+    "name": "com.monomoapp/monomo",
+    "title": "MoNomo",
+    "version": "1.0.1",
+    "description": "Ex-Mormon meetups and resources. Not affiliated with The Church of Jesus Christ of Latter-day Saints",
+    "websiteUrl": "https://monomoapp.com/ai",
+    "icons": [
+        {
+            "src": "https://monomoapp.com/icons/icon-512.png",
+            "mimeType": "image/png",
+            "sizes": [
+                "512x512"
+            ]
+        }
+    ],
+    "remotes": [
+        {
+            "type": "streamable-http",
+            "url": "https://api.monomoapp.com/mcp",
+            "supportedProtocolVersions": [
+                "2026-07-28",
+                "2025-11-25",
+                "2025-06-18",
+                "2025-03-26"
+            ]
+        }
+    ]
+}
